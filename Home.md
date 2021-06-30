@@ -17,6 +17,11 @@ Following steps has to be executed in CLI in order to enable the action workflow
 5. Now we have to just the push the workflows into project root in remote repository.
 6. Any changes/merges in the master branch will result in triggering the workflow and build and deploy the javascript application on Firebase.
 
+# StackBlitz Integeration
+
+similarly this project can be directly deployed from StackBlitz online code editor via Firebase integration.
+
+
 Screenshot:
 
 
